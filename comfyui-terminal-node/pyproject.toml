@@ -1,0 +1,10 @@
+[project]
+name = "comfyui-terminal-node"
+version = "1.0.0"
+description = "Полноценный терминал прямо в интерфейсе ComfyUI — выполняйте команды, не покидая рабочее пространство"
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.urls]
+Repository = "https://github.com/your-username/comfyui-terminal-node"
